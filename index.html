@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mazarull-mama</title>
+    <link rel="stylesheet" href="style.css" title="" type="" />
+    <link rel="shortcut icon" href="img/image.png" type="image/x-icon" />
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-1X283GZ74R"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-1X283GZ74R");
+    </script>
+  </head>
+  <body>
+    <div class="container">
+      <div><strong>Arman</strong></div>
+      <h1>Hi</h1>
+
+      <div id="questionSection">
+        <p class="question">মাজারুল মামা তুমি কি জীবনে বিয়ে করবে মতামত দাও</p>
+        <div class="buttons">
+          <button class="no-btn" onclick="handleYes()">Yes</button>
+          <button class="yes-btn" onclick="handleYes()">No</button>
+        </div>
+      </div>
+
+      <div id="yesResponse" class="response yes-response">
+        <strong> 🥰🥰🥰 </strong><br /><br />
+        তোমার মতামতটি তোমার আব্বু আম্মুকে জানানো হচ্ছে
+      </div>
+
+      <div id="noResponse" class="response no-response">
+        <strong>✗ No Problem!</strong><br /><br />
+        You chose NO. The action has been cancelled. No changes were made.
+      </div>
+
+      <!--<button class="reset-btn" id="resetBtn" onclick="resetQuestion()">Ask Again</button> -->
+    </div>
+
+    <script src="main.js" defer></script>
+  </body>
+</html>
